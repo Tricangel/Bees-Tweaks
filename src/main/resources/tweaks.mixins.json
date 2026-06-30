@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "bee.tweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BiomeMixin",
+    "BiomeMixin2",
+    "EnderchestMixin",
+    "EnumMixin",
+    "FireworkRocketItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "WeatherRenderermixin"
+  ]
+}
